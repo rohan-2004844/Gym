@@ -1,0 +1,341 @@
+:root{
+    --primary-color:#ff660d;
+    --secondary-color:#212121;
+    --light-color:#ffffff;
+    --dark-color:#000000;
+    --bg-color: #f5f6f7;
+}
+
+
+
+body, h1, h2, h3{
+    font-family: "Zen Dots", sans-serif;
+}
+h4, h5, h6, p, a, span, li, button{
+    font-family: "Roboto", sans-serif;
+}
+h4{
+    color: var(--primary-color);
+}
+a{
+    text-decoration: none;
+    transition: .4s;
+}
+a:hover{
+    color: var(--primary-color);
+
+}
+ul{
+    list-style: none;
+    padding-left: 0;
+}
+img{
+    max-width: 100%;
+}
+.btn-primary{
+    background: var(--primary-color);
+    color: var(--light-color);
+    padding: 10px 40px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: .4s;
+    border-radius: 0;
+}
+.btn-primary:hover{
+    background: var(--dark-color);
+    color: var(--light-color);
+}
+
+/* ----- Navbar css start ----- */
+.header-menu{
+    background: var(--dark-color);
+   border-bottom: 1px solid var(--primary-color);
+}
+.primary-menu li a{
+    color: var(--light-color);
+    padding: 10px 20px;
+    font-weight: 400;
+}
+.primary-menu li a:hover{
+    color: var(--primary-color);
+}
+.contact-text h3{
+    color: var(--light-color);
+    margin-right: 20px;
+    font-size: 22px;
+}
+.contact-num-em {
+    color: var(--light-color);
+    font-size: 15px;
+}
+/* ---------- navbar css end ---------- */
+
+/* ----- Hero section css start ----- */
+.banner-section{
+    background: url(../img/baner.jpg) no-repeat ;
+    background-size: cover;
+    background-position: center;
+    padding: 220px 0;
+    position: relative;
+    z-index: 1;
+}
+.banner-section::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: -1;
+}
+.banner-text h1{
+    font-size: 60px;
+    color: #ffffff;
+}
+.banner-text h4{
+    color: var(--light-color);
+}
+.banner-text strong{
+    color: var(--primary-color);
+}
+/* ------- banner section css end-------- */
+
+/* ---- ----- abaout section css start */
+.about-text{
+    margin-top: 100px;
+}
+.about-text h1{
+    font-size: 45px;
+}
+.about-text h4{
+    color: var(--primary-color);
+}
+.about-text p{
+    margin: 20px 0 30px 0;
+    line-height: 1.8;  
+}
+/* ----- About section css end ----- */
+/* ----- Services section css start ----- */
+.service-section{
+    background: var(--bg-color);
+}
+.service-info{
+    padding: 20px;
+    transition: .4s;
+    background: var(--bg-color);
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    border: 1px solid var(--primary-color);
+    border-radius: 5px;
+}
+.service-info:hover{
+    background: var(--primary-color);
+    color: var(--light-color);
+    border-radius: 5px;
+}.service-info:hover h4{
+    color: var(--light-color);
+}
+.service-text h4{
+    font-weight: 700;
+}
+/* --------- Services section css end --------- */
+
+/* ----- Gallery section css start ----- */
+.gallery-section{
+    background: var(--dark-color);
+}
+.title-section h1{
+    color: var(--light-color);
+}
+.title-section h4{
+    color: var(--primary-color);
+}
+.mb-5{
+    margin-bottom: -50px;
+}
+.food-text h5{
+    color: var(--primary-color);
+}
+.gallery-image{
+    width: 305px;
+    height: 540px;
+    overflow: hidden;
+}
+.gallery-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .4s;
+}
+.gallery-image:hover img{
+    transform: scale(1.1);
+}
+.food-image{
+    width: 413px;
+    height: 496px;
+    overflow: hidden;
+}
+.food-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .4s;
+}
+.food-image:hover img{
+    transform: scale(1.1);
+}
+/* gallery section css end */
+
+/* --------- why choose us section css start --------- */
+.why-choos-us-section{
+    background: var(--bg-color);
+   
+}
+.choos-text h1{
+    color: var(--primary-color);
+    font-size: 65px;
+    margin-top: 140px;
+}
+.choos-text h2{
+    border-bottom: 3px solid #ddd;
+    padding-bottom: 40px;
+}
+.choos-text p{
+    margin-top: 40px;
+    font-size: 18px;
+    line-height: 1.7em;
+}
+/* --------- Pricing section start------ */
+.price-content{
+    background: var(--bg-color);
+    padding: 20px;
+}
+.price-content h1{
+    color: var(--primary-color);
+    background: var(--dark-color);
+    padding: 20px 40px;
+    text-align: center;
+}
+.price-content h2{
+    font-size: 50px;
+    text-align: center;
+    margin-top: 30px;
+}
+.price-content p{
+    font-size: 22px;
+    text-align: center;
+    border-bottom: 2px solid #ddd;
+    margin-bottom: 20px;
+}
+.price-content ul li{
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.price-content ul li i{
+    height: 25px;
+    width: 25px;
+    margin-right: 7px;
+    color: var(--primary-color);
+}
+.price-content .price-button{
+    
+    text-align: center;
+    padding: 30px 0;
+}
+/* --------- Pricing section end------ */
+
+
+/* --------- why choos us  section end-------- */
+/* ---------- contact section start-------- */
+.contact-section{
+    background: var(--dark-color);
+    color: var(--light-color);
+}
+.we-are-here h3{
+    font-size: 20px;
+}
+.we-are-social ul li a{
+    color: var(--dark-color);
+    padding: 10px 10px;
+    font-size: 20px;
+}
+.we-are-social ul li a i{
+    color: #ffffff;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%;
+    border: 1px solid #ddd;
+    transition: .4s;
+}
+.we-are-social ul li a i:hover{
+    color: var(--light-color);
+    background: var(--primary-color);
+}
+
+.contact-title{
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+.form-group input{
+    padding: 12px 10px;
+    border-radius: 0;
+    border: 2px solid #ddd;
+    background: rgba(255, 255, 255, 0.2);
+    color: var(--light-color);
+}
+.form-group input:focus{
+    border: 2px solid var(--primary-color);
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: none;
+}
+.form-group input::placeholder{
+    color: var(--light-color);
+    font-weight: 300;
+}
+.form-group textarea{
+    height: 120px;
+    border-radius: 0;
+    border: 2px solid #ddd;
+    background: rgba(255, 255, 255, 0.2);
+    color: #ff660d;
+}
+.form-group textarea:focus{
+    border: 2px solid var(--primary-color);
+    box-shadow: none;
+    background: rgba(255, 255, 255, 0.2);
+}
+.form-group textarea::placeholder{
+    color: var(--primary-color);
+}
+
+.contact-bg{
+    background: url(../img/video_img_2.png) no-repeat;
+    background-size: cover;
+    padding: 200px 0;
+    color: var(--light-color);
+    position: relative;
+    z-index: 1;
+}
+.contact-bg::after{
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: -1;
+}
+.contact-text a{
+    color: var(--primary-color);
+    font-size: 22px;
+
+}
+.contact-text span{
+    color: var(--light-color);
+}
+/* Contact section end-------- */
